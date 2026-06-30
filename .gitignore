@@ -1,0 +1,6 @@
+/dist/*.zip
+/tools/pcp-*.txt
+/tools/test-*.php
+/tools/activate-and-generate.php
+/.DS_Store
+Thumbs.db

@@ -1,0 +1,108 @@
+.adct-llms-wrap .nav-tab-wrapper {
+	margin-bottom: 1.25rem;
+}
+
+.adct-llms-panel.hidden {
+	display: none;
+}
+
+.adct-llms-section-box {
+	border: 1px solid #dcdcde;
+	background: #fff;
+	padding: 1rem 1.25rem;
+	margin: 0 0 1rem;
+	border-radius: 4px;
+}
+
+.adct-llms-section-box legend {
+	font-weight: 600;
+	padding: 0 0.25rem;
+}
+
+.adct-llms-rule-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-bottom: 0.75rem;
+	align-items: center;
+}
+
+.adct-llms-rule-row input[type="text"],
+.adct-llms-rule-row select {
+	min-width: 140px;
+}
+
+.adct-llms-checklist {
+	margin: 0 0 1.5rem;
+	padding: 0;
+	list-style: none;
+}
+
+.adct-llms-checklist li {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.5rem;
+	margin-bottom: 0.5rem;
+}
+
+.adct-llms-checklist li.is-done {
+	color: #1d6f42;
+}
+
+.adct-llms-checklist li.is-pending {
+	color: #8a4b00;
+}
+
+.adct-llms-checklist em {
+	display: block;
+	font-size: 12px;
+	color: #646970;
+	font-style: normal;
+}
+
+.adct-llms-preview-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1rem;
+	margin-top: 1rem;
+}
+
+.adct-llms-license-card {
+	border: 1px solid #dcdcde;
+	background: #fff;
+	padding: 1.25rem 1.5rem;
+	border-radius: 4px;
+	max-width: 640px;
+}
+
+.adct-llms-license-badge {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	padding: 5px 10px;
+	border-radius: 999px;
+	margin-bottom: 12px;
+}
+
+.adct-llms-license-badge.is-active {
+	background: #e6f4ea;
+	color: #1e7e34;
+}
+
+.adct-llms-license-badge.is-warn {
+	background: #fef7e0;
+	color: #9a6700;
+}
+
+.adct-llms-license-badge.is-error {
+	background: #fce8e6;
+	color: #c5221f;
+}
+
+@media (max-width: 1100px) {
+	.adct-llms-preview-grid {
+		grid-template-columns: 1fr;
+	}
+}
